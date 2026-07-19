@@ -1,0 +1,21 @@
+# Compiled simulation output
+*.out
+*.vvp
+*_sim
+
+# Waveform files
+*.vcd
+
+# GTKWave save files
+*.gtkw
+
+# Backup files
+*.bak
+*~
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
